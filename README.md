@@ -1,6 +1,9 @@
 Ejercicios de Lenguajes de Marcado - Semana 1
+
 Estudiante: Inti Fernandez
+
 Materia: Lenguajes de Marcado
+
 Fecha: Abril 2026
 
 📝 Descripción
