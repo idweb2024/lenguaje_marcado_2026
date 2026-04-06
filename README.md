@@ -39,5 +39,3 @@ Sintaxis XML: Declaraciones, etiquetas raíz, elementos anidados y atributos.
 Sintaxis JSON: Pares clave-valor, tipos de datos (strings, numbers, booleans), arrays y objetos.
 
 Validación: Identificación y corrección de errores comunes de formato.
-
-Interoperabilidad: Mapeo de datos entre formatos para asegurar la integridad de la información.
