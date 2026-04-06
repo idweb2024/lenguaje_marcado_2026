@@ -1,0 +1,29 @@
+{
+    "catalogo": {
+        "drama": [
+        {
+            "titulo": "El secreto de sus ojos",
+            "director": "Juan José Campanella",
+            "sinopsis": "Un agente judicial rememora un caso sin resolver de 25 años atrás"
+        },
+        {
+            "titulo": "Relatos salvajes",
+            "director": "Damián Szifron",
+            "sinopsis": "Seis historias sobre la tensión y la violencia latente en la sociedad"
+        }
+        ],
+        "ciencia ficcion": [
+        {
+            "titulo": "Inception",
+            "director": "Christopher Nolan",
+            "sinopsis": "Un ladrón que roba secretos a través de los sueños recibe una misión inversa"
+        },
+        {
+            "titulo": "Interstellar",
+            "director": "Christopher Nolan",
+            "sinopsis": "Un grupo de exploradores viaja a traves de un agujero de gusano en busca de un nuevo hogar"
+        }
+        ]
+    }, 
+        "_comment1": "Guardar para ejercicio 10"
+}

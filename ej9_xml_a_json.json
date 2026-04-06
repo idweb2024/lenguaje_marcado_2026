@@ -1,0 +1,40 @@
+{
+  "catalogo": {
+    "categorias": [
+      {
+        "nombre": "Electrónica",
+        "productos": [
+          {
+            "id": "P001",
+            "nombre": "Auriculares inalámbricos",
+            "precio": 45000,
+            "descripcion": "Bluetooth 5.0, 30hs batería"
+          },
+          {
+            "id": "P002",
+            "nombre": "Teclado mecánico",
+            "precio": 38000,
+            "descripcion": "Switch red, retroiluminado RGB"
+          }
+        ]
+      },
+      {
+        "nombre": "Libros",
+        "productos": [
+          {
+            "id": "P003",
+            "nombre": "Clean Code",
+            "precio": 12000,
+            "descripcion": "Robert C. Martin, programación limpia"
+          },
+          {
+            "id": "P004",
+            "nombre": "El Principito",
+            "precio": 4500,
+            "descripcion": "Antoine de Saint-Exupéry"
+          }
+        ]
+      }
+    ]
+  }
+}

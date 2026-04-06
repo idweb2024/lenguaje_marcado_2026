@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+    <catalogo>
+        <categoria nombre="Drama">
+            <pelicula>
+                <titulo>El secreto de sus ojos</titulo>
+                <director>Juan José Campanella</director>
+                <sinopsis>Un agente judicial rememora un caso sin resolver de 25 años atrás</sinopsis>
+            </pelicula>
+            
+            <pelicula>
+                <titulo>Relatos salvajes</titulo>
+                <director>Damián Szifron</director>
+                <sinopsis>Seis historias sobre la tensión y la violencia latente en la sociedad</sinopsis>
+            </pelicula>
+        </categoria>
+        
+        <categoria nombre="ciencia_ficcion">
+            <pelicula>
+                <titulo>Inception</titulo>
+                <director>Christopher Nolan</director>
+                <sinopsis>Un ladrón que roba secretos a través de los sueños recibe una misión inversa</sinopsis>
+            </pelicula>
+    
+            <pelicula>
+                <titulo>Interstellar</titulo>
+                <director>Christopher Nolan</director>
+                <sinopsis>Astronautas viajan a través de un agujero de gusano en busca de un nuevo hogar</sinopsis>
+            </pelicula>
+        </categoria>
+    </catalogo>

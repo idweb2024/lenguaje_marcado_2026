@@ -1,0 +1,14 @@
+{
+ "nombre": "María López",
+ "edad": 22,
+ "carrera": "Administración de Empresas",
+ 
+ "cursos": [
+    "Economía",
+    "Contabilidad"
+ ],
+
+"_comment1": "Error solucionado",
+"_comment2": "Expected ',' or ']' after array element in JSON at position 133 (line 8 column 2)(Line 8)"
+}
+

@@ -1,0 +1,12 @@
+{
+"nombre": "Cesar",
+"edad": 20,
+"carrera": "Desarrollo de Software",
+
+"cursos": [
+    "Matemáticas",
+    "Programación",
+    "Base de Datos"
+ ]
+
+}

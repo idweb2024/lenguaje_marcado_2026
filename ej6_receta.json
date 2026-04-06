@@ -1,0 +1,20 @@
+{
+    "nombre": "Alfajores de maicena",
+    "porciones": 24,
+    
+    "ingredientes": [
+        {"nombre": "maicena", "cantidad": 200, "unidad": "g"},
+        {"nombre": "harina", "cantidad": 100, "unidad": "g"},
+        {"nombre": "manteca", "cantidad": 200, "unidad": "g"},
+        {"nombre": "azucar", "cantidad": 100, "unidad": "g"},
+        {"nombre": "dulce de leche", "cantidad": 400, "unidad": "g"}
+    ],
+    "pasos": [
+        "Batir manteca con azúcar hasta obtener crema",
+        "Agregar maicena y harina, mezclar hasta formar masa",
+        "Estirar la masa a 5mm de espesor",
+        "Cortar círculos de 4cm de diámetro",
+        "Hornear 10 minutos a 180°C hasta dorar levemente",
+        "Dejar enfriar y unir de a pares con dulce de leche"
+    ]   
+}

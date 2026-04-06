@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogo>
+    <categoria nombre="Electronica">
+        <producto id="P001">
+            <nombre>Auriculares inalámbricos</nombre>
+            <precio>45000</precio>
+            <descripcion>Bluetooth 5.0, 30hs batería</descripcion>
+        </producto>
+        
+        <producto id="P002">
+            <nombre>Teclado mecánico</nombre>
+            <precio>38000</precio>
+            <descripcion>Switch red, retroiluminado RGB</descripcion>
+        </producto>    
+    </categoria>
+
+    <categoria nombre="Libros">
+        <producto id="P003">
+            <nombre>Clean Code</nombre>
+            <precio>12000</precio>
+            <descripcion>Robert C. Martin, programación limpia</descripcion>
+            </producto>
+        
+        <producto id="P004">
+            <nombre>El Principito</nombre>
+            <precio>4500</precio>
+            <descripcion>Antoine de Saint-Exupéry</descripcion>
+        </producto>
+    </categoria>
+</catalogo>
+<!--Guardar este archivo para ejercicio 9-->

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<menu restaurante="La Parrilla">
+    <entradas>
+     <item vegetariano="false">
+      <nombre>Empanadas de carne</nombre>
+      <precio>800</precio>
+     </item>
+
+     <item vegetariano="true">
+      <nombre>Provoleta</nombre>
+      <precio>950</precio>
+     </item>
+    </entradas>
+    
+    <principales>
+     <item>
+      <nombre>Bife de chorizo</nombre>
+      <precio>2800</precio>
+     </item>
+     <item>
+      <nombre>Milanesa napolitana</nombre>
+      <precio>2200</precio>
+     </item>
+    </principales>
+
+    <postres>
+     <item>
+      <nombre>Flan con dulce</nombre>
+      <precio>600</precio></item>
+     <item>
+      <nombre>Panqueques</nombre>
+      <precio>700</precio></item>
+    </postres>
+    
+    <bebidas>
+    <item>
+     <nombre>Agua mineral</nombre>
+     <precio>400</precio></item>
+    <item>
+     <nombre>Vino malbec</nombre>
+     <precio>1800</precio></item>
+    </bebidas>
+    
+</menu>

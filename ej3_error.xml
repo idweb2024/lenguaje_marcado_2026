@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Corrección-->
+<!--El error es que </cursos> aparece después de </estudiante>-->
+<!--Tampoco tiene la declaración <?xml version="1.0" encoding="UTF-8"?>-->
+
+<estudiante>
+  <nombre>Pablo Rodriguez</nombre>
+  <edad>21</edad>
+  <carrera>Ingeniería en Informática</carrera>
+ 
+  <cursos>
+   <curso>Matemáticas</curso>
+   <curso>Física</curso>
+  </cursos>
+
+</estudiante>
